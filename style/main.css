@@ -1,0 +1,122 @@
+@import url(./font.css);
+/* O'zgaruvchilar */
+
+:root {
+    --MB: "MB", sans-serif;
+    --MM: "MM", sans-serif;
+    --MR: "MR", sans-serif;
+    --primary: #000;
+    --secontary: #fff;
+    --dark-gray: #282828;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    background-color: black;
+}
+
+.page__header {
+    background-color: var(--dark-gray);
+    padding-block: 6px;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__nav {
+   display: flex;
+   gap: 30px;
+   align-items: center;
+}
+
+.nav__link {
+    color: var(--secontary);
+    font-family: var(--MB);
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.user__action {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.models {
+    margin: 79px 0 50px;
+}
+
+.models_content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.content_card {
+    background-color: var(--secontary);
+    padding: 15px;
+    width: 255px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 6px;
+}
+
+.card_title {
+    color: var(--primary);
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.card_img {
+    max-width: 127px;
+    width: 100%;
+    object-fit: contain;
+    height: 167px;
+}
+
+.card_price {
+    color: var(--primary);
+    font-family: var(--MR);
+    font-size: 14px;
+    line-height: 17px;
+    text-transform: uppercase;
+}
+
+.card_btn {
+    margin-top: 10px;
+    padding: 7px 57px;
+    background-color: var(--primary);
+    color: var(--secontary);
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-family: var(--MB);
+    font-size: 16px;
+    line-height: 20px;
+    text-transform: uppercase;
+    transition: .3s;
+
+    &:hover {
+        scale: 1.1;
+        cursor: pointer;
+    }
+}
